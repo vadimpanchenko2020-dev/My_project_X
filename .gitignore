@@ -23,3 +23,4 @@ data/report.json
 .idea/
 *.swp
 .DS_Store
+src/examples/
