@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# отчёты и логи
+*.log
+*.json
+big.log
+output.json
+report.json
+data/app.log
+data/big.log
+data/logs.txt
+data/input.json
+data/output.json
+data/report.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
